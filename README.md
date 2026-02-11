@@ -1,20 +1,20 @@
 # Linked List Algorithms & Prime Generator (Java)
 
-This project demonstrates multiple linked list algorithms implemented in Java, including list reversal, cyclic rotation, and a prime number generator using linked list manipulation.
+A Java implementation of core linked list algorithms and a prime number generator built from scratch using pointer-based data structures.
 
-Originally completed as part of a Data Structures course (CS2050), this project focuses on pointer manipulation, algorithm implementation, and list traversal logic.
+This project demonstrates in-place linked list manipulation, algorithmic pointer control, and dynamic list filtering without using Java’s built-in collection utilities.
 
 ---
 
 ## 📚 Concepts Demonstrated
 
-- Singly Linked List manipulation
-- Reverse Linked List algorithm
-- Linked List cyclic rotation
-- Prime number generation using list filtering
+- Singly Linked List implementation
+- In-place reverse linked list algorithm
+- Linked list rotation (cycle operation)
+- Prime number generation via iterative filtering
 - Node pointer updates and reference management
 - Iterative traversal logic
-- Basic algorithmic complexity awareness
+- Time and space complexity analysis
 
 ---
 
@@ -25,46 +25,57 @@ Implements the classic in-place reversal algorithm.
 **Goal:** Reverse the links between nodes so the last node becomes the head.
 
 ### Core Idea:
-- Track previous, current, and next nodes
+- Track `previous`, `current`, and `next` node references
 - Redirect each node’s `next` pointer
-- Update head reference at completion
+- Update head reference after traversal completes
 
-Time Complexity: **O(n)**  
-Space Complexity: **O(1)**
+**Time Complexity:** O(n)  
+**Space Complexity:** O(1)
 
 ---
 
-## 🔄 Linked List Cycle (Rotation)
+## 🔄 Linked List Rotation (Cycle)
 
 Moves the first node of the list to the back.
 
 **Goal:** Rotate the list forward by one position.
 
 ### Core Idea:
-- Track the second node
-- Find the last node
-- Reconnect pointers
+- Store reference to the second node
+- Traverse to locate the last node
+- Reconnect pointers to reposition the first node
 - Update head reference
 
-Time Complexity: **O(n)**  
-Space Complexity: **O(1)**
+**Time Complexity:** O(n)  
+**Space Complexity:** O(1)
 
 ---
 
 ## 🔢 Prime Number Generator
 
-Implements a filtering-based approach to generate prime numbers using linked list manipulation.
+Implements a filtering-based approach to generate prime numbers using linked list manipulation (similar in spirit to the Sieve of Eratosthenes).
 
 ### Process:
-- Populate list with candidate integers
+- Populate a list with candidate integers
 - Iteratively remove composite numbers
 - Store discovered primes
 - Display results
 
 Demonstrates:
 - Iterative filtering
-- Modulo divisibility checks
-- Dynamic list modification
+- Modulo-based divisibility checks
+- Dynamic node removal
+- List restructuring during traversal
+
+---
+
+## 🗂 Project Structure
+
+src/
+LList.java
+ListInterface.java
+LinkedListExtensionsTest.java
+Primes.java
 
 ---
 
@@ -72,37 +83,28 @@ Demonstrates:
 
 Compile:
 
-```bash
+bash
 javac *.java
-```
 
 Run:
-
-```bash
 java Primes
-```
 
-(or run the appropriate driver class included in the project)
-
----
-
-## 🎯 Why This Project Matters
+🎯 Why This Project Matters
 
 This project strengthens understanding of:
 
 - Pointer manipulation
+
 - In-place algorithm design
+
 - Linked structure traversal
+
 - Reference reassignment logic
-- Building algorithms without built-in collection utilities
 
-These are foundational concepts for technical interviews and backend systems programming.
+- Implementing algorithms without built-in collection frameworks
 
----
+👨‍💻 Author
 
-## 👨‍💻 Author
-
-Cameron Pruett  
-Computer Science Student  
-Data Structures & Algorithms Focus
-
+Cameron Pruett
+Computer Science Student
+Focused on Data Structures, Algorithms, and Systems Development
